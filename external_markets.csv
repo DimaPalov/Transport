@@ -1,0 +1,7 @@
+﻿market,administrative_scope,population,reference_date,model_role,main_access_relation,source_note
+Moscow,City of federal significance,13274285,2025-01-01,major external commute market,Primarily E01 and E02 catchments,Citywide population is context only; not entered as local gate demand
+Khimki,Urban district,280220,2025-01-01,nearby external commute market,E01 and E03 catchments,Adjacent municipality; population is context only
+Lobnya,Urban district,82353,2025-01-01,nearby external commute market,E02 and E03 catchments,Adjacent municipality north of the model; population is context only
+Mytishchi,Urban district,314245,2025-01-01,regional external commute market,E02 and eastern wider catchment,"Official Mytishchi municipal report citing Rosstat population at 01.01.2025; urban-district scope, not only the city settlement."
+Dolgoprudny,Urban district,118760,2025-01-01,municipal population scope comparison,Internal zones plus territories outside the continental model boundary,Do not use this total as internal-zone population
+Northern Dolgoprudny settlements,Local microdistrict/settlement group,18000,2025 local authority estimate,External-to-model local market,E03 and E02 catchments,Approximate actual residents; overlaps the Dolgoprudny municipal total and must not be added to it
